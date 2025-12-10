@@ -49,7 +49,7 @@ CPU部署的模型，速度挺快的。
 pip install -r requirements.txt
 ```
 
-3. Download the model:
+3. Download the model(Must run this step before starting the service):
 
 ```bash
 python download.py
